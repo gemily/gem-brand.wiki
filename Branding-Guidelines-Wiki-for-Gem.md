@@ -1,7 +1,5 @@
 Welcome to the gem-brand wiki!
 
-Welcome to the gem-brand wiki!
-
 #Branding Guidelines
 
 Please consult this wiki for correct branding for Gem. 
